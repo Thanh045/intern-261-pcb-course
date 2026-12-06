@@ -1905,7 +1905,7 @@
 			(uuid "906b4963-485c-4e4a-afaf-d21b21cb24a5")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/6d9e77a6-8f79-41ad-aee3-77649661c428"
 					(reference "#PWR031")
 					(unit 1)
@@ -2029,7 +2029,7 @@
 			(uuid "6f46870e-e7ea-489f-b78a-ee38395d8635")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/6d9e77a6-8f79-41ad-aee3-77649661c428"
 					(reference "U8")
 					(unit 1)
@@ -2134,7 +2134,7 @@
 			(uuid "505b360b-b7a4-4f29-98a1-17cdda1929cd")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/6d9e77a6-8f79-41ad-aee3-77649661c428"
 					(reference "J5")
 					(unit 1)
@@ -2214,7 +2214,7 @@
 			(uuid "c7a70c44-2a1b-49ce-a445-f34fd777588d")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/6d9e77a6-8f79-41ad-aee3-77649661c428"
 					(reference "R24")
 					(unit 1)
@@ -2295,7 +2295,7 @@
 			(uuid "1999ee90-ce6d-4b96-a29d-9281b28723bb")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/6d9e77a6-8f79-41ad-aee3-77649661c428"
 					(reference "C42")
 					(unit 1)
@@ -2376,7 +2376,7 @@
 			(uuid "0fb3c957-5e6b-462c-a05a-7a37a9d622ac")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/6d9e77a6-8f79-41ad-aee3-77649661c428"
 					(reference "C44")
 					(unit 1)
@@ -2454,7 +2454,7 @@
 			(uuid "05d5cb7c-77fd-4b8d-995e-8510ed9b1afc")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/6d9e77a6-8f79-41ad-aee3-77649661c428"
 					(reference "#PWR030")
 					(unit 1)
@@ -2535,7 +2535,7 @@
 			(uuid "0e4fa813-78f7-4772-924c-c12673961f22")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/6d9e77a6-8f79-41ad-aee3-77649661c428"
 					(reference "C43")
 					(unit 1)

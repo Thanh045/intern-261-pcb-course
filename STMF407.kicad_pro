@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.95,
-          "width": 0.875
+          "height": 0.625,
+          "width": 0.35
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -522,7 +522,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "SWD_new.kicad_pro",
+    "filename": "STMF407.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -690,18 +690,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "SWD_new.kicad_sch",
-        "name": "STM_new (trang 1)",
+        "filename": "STMF407.kicad_sch",
+        "name": "STMF407",
         "uuid": "04ed9b0a-3bf3-4b4f-a606-115501299dcb"
       }
     ],
-    "used_designators": "#PWR24-53,BZ1,C38-53,D1-7,J4-9,JP4-6,Q1-4,R18-44,RV1,SW2-3,U7-12,Y4",
+    "used_designators": "#PWR24-53,BZ1,C38-53,D1-7,J4-9,JP4-6,Q1-4,R18-45,RV1,SW2-3,U7-12,Y4",
     "variants": []
   },
   "sheets": [
     [
       "04ed9b0a-3bf3-4b4f-a606-115501299dcb",
-      "STM_new (trang 1)"
+      "STMF407"
     ],
     [
       "9764bd8a-5dbe-45fd-88eb-105223eee061",

@@ -754,6 +754,12 @@
 		)
 	)
 	(junction
+		(at 102.87 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93f340e6-263d-4560-ad05-5c2aa468d4e8")
+	)
+	(junction
 		(at 110.49 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -761,13 +767,23 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 77.47) (xy 104.14 85.09)
+			(xy 113.03 67.31) (xy 110.49 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2003a0ee-d2a1-4fb7-8696-2038ee659c3a")
+		(uuid "32a217b3-9424-43c7-8b5d-05be8c4fc9d2")
+	)
+	(wire
+		(pts
+			(xy 104.14 85.09) (xy 104.14 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "567e2117-db78-4231-99e2-1569dd1ed105")
 	)
 	(wire
 		(pts
@@ -791,6 +807,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 77.47) (xy 102.87 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a919b5bc-f443-4212-8828-7c47ad80b05b")
+	)
+	(wire
+		(pts
 			(xy 97.79 92.71) (xy 110.49 92.71)
 		)
 		(stroke
@@ -799,15 +825,29 @@
 		)
 		(uuid "ccacaf07-c336-4ed5-87b3-fde524accbee")
 	)
-	(label "SOURCE"
-		(at 110.49 67.31 90)
+	(global_label "USB_5V"
+		(shape input)
+		(at 110.49 67.31 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "99032476-919c-4d2d-8895-d78dedfa7747")
+		(uuid "4c9067f6-7310-49fb-a2b2-93a4a35e954d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.4291 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "STM_PA8"
 		(shape input)
@@ -903,7 +943,7 @@
 			(uuid "a311985f-b886-47bc-81e3-40c88670a806")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/53861770-76b2-47ed-9a33-d1fce05b913e"
 					(reference "#PWR052")
 					(unit 1)
@@ -983,7 +1023,7 @@
 			(uuid "dc146f49-939b-43cc-ad0f-4951cbf52111")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/53861770-76b2-47ed-9a33-d1fce05b913e"
 					(reference "R43")
 					(unit 1)
@@ -1025,7 +1065,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Buzzer_Beeper:MagneticBuzzer_CUI_CMT-8504-100-SMT"
 			(at 112.395 67.31 90)
 			(hide yes)
 			(show_name no)
@@ -1065,7 +1105,7 @@
 			(uuid "79946a33-53ec-4840-a735-6abf52d83fc4")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/53861770-76b2-47ed-9a33-d1fce05b913e"
 					(reference "BZ1")
 					(unit 1)
@@ -1153,7 +1193,7 @@
 			(uuid "5f817a27-f846-40a8-bf32-afbc343be728")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/53861770-76b2-47ed-9a33-d1fce05b913e"
 					(reference "Q4")
 					(unit 1)
@@ -1235,7 +1275,7 @@
 			(uuid "32390530-914a-4784-887f-255de14a76b8")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/53861770-76b2-47ed-9a33-d1fce05b913e"
 					(reference "R44")
 					(unit 1)

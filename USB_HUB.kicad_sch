@@ -3153,7 +3153,7 @@
 			(uuid "656c7433-0a15-44e4-842a-02f04ba13b18")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "#PWR023")
 					(unit 1)
@@ -3231,7 +3231,7 @@
 			(uuid "50adef86-e4f3-47fe-b639-dfbffe94e1e3")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "#PWR021")
 					(unit 1)
@@ -3313,7 +3313,7 @@
 			(uuid "bcb1c588-6caf-4e0e-936e-7be57c29d318")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C34")
 					(unit 1)
@@ -3391,7 +3391,7 @@
 			(uuid "899fbb1d-8ce3-4f8a-ae10-92bdb8b0c05a")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "#PWR020")
 					(unit 1)
@@ -3516,7 +3516,7 @@
 			(uuid "1701fb48-cb65-4303-b0c5-d64b64a6af2a")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "U6")
 					(unit 1)
@@ -3608,7 +3608,7 @@
 			(uuid "73a0e0f2-cae4-4f82-9dfe-5d96ee78fbf1")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "J3")
 					(unit 1)
@@ -3690,7 +3690,7 @@
 			(uuid "cc648b8a-f9e3-4d4e-a495-03186dd2c941")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C36")
 					(unit 1)
@@ -3772,7 +3772,7 @@
 			(uuid "cae4e3ae-6571-406d-8432-c0fdcddf7ebe")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "R17")
 					(unit 1)
@@ -3853,7 +3853,7 @@
 			(uuid "bac67bb2-3df3-4099-8c7e-12e590222135")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C38")
 					(unit 1)
@@ -3934,7 +3934,7 @@
 			(uuid "4473c127-9bfd-4281-99b0-219eab5a6463")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C31")
 					(unit 1)
@@ -4094,7 +4094,7 @@
 			(uuid "f77f3c91-5702-4528-a965-163e2df05c14")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "U5")
 					(unit 1)
@@ -4175,7 +4175,7 @@
 			(uuid "c18c4f11-7ea2-4eb1-a7c5-544d62b775e2")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C39")
 					(unit 1)
@@ -4257,7 +4257,7 @@
 			(uuid "baa276cc-c83f-40f8-a287-1897fdc4c1d9")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "R16")
 					(unit 1)
@@ -4339,7 +4339,7 @@
 			(uuid "371aa07d-579e-4f73-b1f0-b5acacf0f2c6")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C33")
 					(unit 1)
@@ -4421,7 +4421,7 @@
 			(uuid "1f6028b5-9fe3-4984-bc7f-8e96a7680544")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C32")
 					(unit 1)
@@ -4503,7 +4503,7 @@
 			(uuid "f7ae14c6-ea3f-4e39-9298-798085f84204")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C35")
 					(unit 1)
@@ -4584,7 +4584,7 @@
 			(uuid "a80736f0-ba50-4bd1-8620-1d989e0e89a9")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "Y3")
 					(unit 1)
@@ -4662,7 +4662,7 @@
 			(uuid "bb0a8242-7c5e-4a03-93d2-55a9f4b90cb8")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "#PWR022")
 					(unit 1)
@@ -4740,7 +4740,7 @@
 			(uuid "d80951d4-012d-41ef-976f-6bd002fc7b54")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "#PWR024")
 					(unit 1)
@@ -4818,7 +4818,7 @@
 			(uuid "895f4cd4-9dcb-42b4-a0b9-b29457d5c9bc")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "#PWR018")
 					(unit 1)
@@ -4896,7 +4896,7 @@
 			(uuid "adc54baf-b137-46df-8a3b-ebc693b33c5e")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "#PWR019")
 					(unit 1)
@@ -4978,7 +4978,7 @@
 			(uuid "36d1c82e-47ff-4c3f-91d6-868c4276f370")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C37")
 					(unit 1)
@@ -5060,7 +5060,7 @@
 			(uuid "a0a36f83-3fe1-4a4b-8c34-c0e5c18fde86")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/e8f6b89b-1f56-4102-ab74-1da4d9f534a3"
 					(reference "C26")
 					(unit 1)

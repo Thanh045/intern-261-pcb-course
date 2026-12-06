@@ -1178,7 +1178,7 @@
 			(uuid "6e10c690-3501-496a-a183-0e6372ce4c69")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/f8d166c7-833f-48ed-a28e-574d6029c4aa"
 					(reference "R26")
 					(unit 1)
@@ -1259,7 +1259,7 @@
 			(uuid "1b7c57c3-8684-4c1f-8b72-c86732bea17d")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/f8d166c7-833f-48ed-a28e-574d6029c4aa"
 					(reference "C46")
 					(unit 1)
@@ -1378,7 +1378,7 @@
 			(uuid "4be526e1-3879-4b8f-9ed6-3e62af843051")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/f8d166c7-833f-48ed-a28e-574d6029c4aa"
 					(reference "U9")
 					(unit 1)
@@ -1456,7 +1456,7 @@
 			(uuid "f796ce73-cb2e-4d05-aa86-83ee777c2ca9")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/f8d166c7-833f-48ed-a28e-574d6029c4aa"
 					(reference "#PWR033")
 					(unit 1)
@@ -1534,7 +1534,7 @@
 			(uuid "7b6c2ce6-89a1-41cc-9d9a-f0d8e9ce98b5")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/f8d166c7-833f-48ed-a28e-574d6029c4aa"
 					(reference "#PWR032")
 					(unit 1)
@@ -1615,7 +1615,7 @@
 			(uuid "3bda2632-279d-411a-b737-5fd1f7168162")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/f8d166c7-833f-48ed-a28e-574d6029c4aa"
 					(reference "C45")
 					(unit 1)
@@ -1696,7 +1696,7 @@
 			(uuid "bfd64a12-c987-4d6d-acda-ad3b2488a2fa")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/f8d166c7-833f-48ed-a28e-574d6029c4aa"
 					(reference "C47")
 					(unit 1)
@@ -1776,7 +1776,7 @@
 			(uuid "1d46c0f4-6a84-422e-bc56-ccac6ce83af3")
 		)
 		(instances
-			(project "SWD_new"
+			(project "STMF407"
 				(path "/04ed9b0a-3bf3-4b4f-a606-115501299dcb/f8d166c7-833f-48ed-a28e-574d6029c4aa"
 					(reference "R25")
 					(unit 1)
