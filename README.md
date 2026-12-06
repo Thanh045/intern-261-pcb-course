@@ -85,20 +85,24 @@ Thiết kế sử dụng các vùng đổ đồng (copper zone) và via xuyên l
 
 ## 5. Tiến độ thiết kế và kiểm tra
 
-Dự án đã có sơ đồ nguyên lý và layout PCB. Theo ảnh kết quả DRC gần nhất được cung cấp trong quá trình thiết kế:
+Sơ đồ nguyên lý và layout PCB 4 lớp đã được hoàn thành. Dự án đã thực hiện kiểm tra quy tắc thiết kế (DRC) và kiểm tra đồng bộ giữa sơ đồ nguyên lý và PCB (Schematic Parity).
+
+### Kết quả kiểm tra
+
+Theo kết quả kiểm tra của tác giả:
 
 | Hạng mục kiểm tra | Kết quả |
-| --- | ---: |
+| --- | --- |
 | Errors (lỗi) | 0 |
 | Unconnected Items (kết nối còn thiếu) | 0 |
-| Warnings (cảnh báo) | 192 |
+| Schematic Parity (đồng bộ schematic và PCB) | Đã kiểm tra |
+| Warnings (cảnh báo) | 192 – liên quan đến Silkscreen |
 
-Kết quả này chưa được kiểm tra lại độc lập trên file PCB trong bản nén. Ảnh DRC cũng cho thấy chưa chạy kiểm tra đồng bộ giữa schematic và PCB (Schematic Parity).
+Các cảnh báo còn lại liên quan đến lớp chữ và hình in trên PCB (Silkscreen), không phải lỗi kết nối điện. Cần rà soát khả năng đọc ký hiệu linh kiện và các nội dung in trước khi sản xuất.
 
 ### Các công việc cần thực hiện trước khi sản xuất
 
-- Chạy lại ERC và DRC, bao gồm kiểm tra đồng bộ schematic với PCB.
-- Kiểm tra các cảnh báo còn lại, đặc biệt là đường mạch thạch anh có đầu thừa và các cảnh báo liên quan đến gia công.
+- Rà soát các cảnh báo Silkscreen còn lại và kiểm tra lại ERC/DRC nếu có thay đổi thiết kế.
 - Đối chiếu footprint linh kiện, vị trí đầu nối, khả năng chịu dòng của đường nguồn và trở kháng vi sai USB với stackup sản xuất đã chọn.
 - Xuất và kiểm tra file Gerber, file khoan; chuẩn bị danh sách linh kiện (BOM) và file tọa độ linh kiện nếu cần lắp ráp.
 
